@@ -3337,5 +3337,29 @@
    "{benny} and friends celebrating."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_helps_mom_139",
+  "title": "Benny Helps Mom 🐰",
+  "theme": "moral",
+  "moral": "Helping parents makes them happy",
+  "lines": [
+   "Oh no, mom is tired!",
+   "She needs some help.",
+   "Let's clean up toys.",
+   "We can make lunch.",
+   "Let's set the table.",
+   "Mom is very happy.",
+   "We made her day.",
+   "Helping parents makes them happy"
+  ],
+  "scenes": [
+   "{benny} and mom in kitchen",
+   "{benny} cleaning up toys",
+   "{benny} making sandwich",
+   "{benny} setting table",
+   "{benny} hugging mom"
+  ],
+  "ai": true
  }
 ]
