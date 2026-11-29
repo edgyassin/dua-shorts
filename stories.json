@@ -3409,5 +3409,29 @@
    "{benny} smiling happily"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_make_us_happy_142",
+  "title": "Friends Make Us Happy 🐰",
+  "theme": "moral",
+  "moral": "Friendship makes life more fun and happy.",
+  "lines": [
+   "Something exciting happened today!",
+   "It was sunny outside.",
+   "Children played together.",
+   "They laughed and ran.",
+   "They helped each other.",
+   "They felt happy together.",
+   "They became good friends.",
+   "Friendship makes life happy."
+  ],
+  "scenes": [
+   "{benny} and {adam} played outside.",
+   "{maya} and {lina} joined them.",
+   "{benny} and {adam} shared toys.",
+   "{maya} and {lina} smiled together.",
+   "{benny} and friends played happily."
+  ],
+  "ai": true
  }
 ]
