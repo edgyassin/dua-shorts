@@ -3361,5 +3361,29 @@
    "{benny} hugging mom"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_work_as_one_140",
+  "title": "Friends Work as One 🤝",
+  "theme": "moral",
+  "moral": "Teamwork helps achieve great things.",
+  "lines": [
+   "Something big is happening!",
+   "Everyone is working together.",
+   "They need to finish fast.",
+   "Time is running out quickly.",
+   "But they don't give up.",
+   "They help each other out.",
+   "Success is finally achieved.",
+   "Teamwork helps achieve great things."
+  ],
+  "scenes": [
+   "{benny} and {adam} are planning.",
+   "{maya} and {lina} are working.",
+   "{benny} is lifting heavy blocks.",
+   "{adam} and {maya} are building.",
+   "{lina} and friends are celebrating."
+  ],
+  "ai": true
  }
 ]
