@@ -3385,5 +3385,29 @@
    "{lina} and friends are celebrating."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_day_141",
+  "title": "Benny's Kind Day 🌞",
+  "theme": "moral|islamic",
+  "moral": "Being kind and giving charity is good",
+  "lines": [
+   "Wow, {benny} found money!",
+   "He said Bismillah",
+   "Then gave to poor",
+   "Said Alhamdulillah",
+   "Felt happy inside",
+   "Did good deed daily",
+   "Helped those in need",
+   "Kindness is the best"
+  ],
+  "scenes": [
+   "{benny} holding money",
+   "{benny} saying Bismillah",
+   "{benny} giving charity",
+   "{benny} saying Alhamdulillah",
+   "{benny} smiling happily"
+  ],
+  "ai": true
  }
 ]
