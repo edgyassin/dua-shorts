@@ -3457,5 +3457,29 @@
    "{'image': '{benny} and {adam} hugging'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_grateful_friends_144",
+  "title": "Grateful Friends 🐰",
+  "theme": "moral",
+  "moral": "Gratitude makes us happy and strong.",
+  "lines": [
+   "Something wonderful happened!",
+   "It was {benny}'s birthday.",
+   "He felt grateful.",
+   "He shared toys.",
+   "He felt happy.",
+   "His friends felt happy.",
+   "They played together.",
+   "Gratitude makes us happy and strong."
+  ],
+  "scenes": [
+   "{benny} blowing candles.",
+   "{benny} and {adam} playing.",
+   "{maya} and {lina} smiling.",
+   "{benny} sharing toys.",
+   "{benny} and friends playing."
+  ],
+  "ai": true
  }
 ]
