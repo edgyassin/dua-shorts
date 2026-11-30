@@ -3433,5 +3433,29 @@
    "{benny} and friends played happily."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_sorry_fixes_friends_143",
+  "title": "Sorry Fixes Friends 😊",
+  "theme": "moral",
+  "moral": "Saying sorry makes everything okay.",
+  "lines": [
+   "Oh no, {benny} hurt {adam}!",
+   "He felt bad inside.",
+   "He wanted to fix it.",
+   "He thought about what to do.",
+   "He said sorry to {adam}.",
+   "They hugged each other.",
+   "Now they're friends again.",
+   "Saying sorry makes everything okay."
+  ],
+  "scenes": [
+   "{'image': '{benny} and {adam} playing'}",
+   "{'image': '{benny} looking sad'}",
+   "{'image': '{benny} thinking'}",
+   "{'image': '{benny} saying sorry to {adam}'}",
+   "{'image': '{benny} and {adam} hugging'}"
+  ],
+  "ai": true
  }
 ]
