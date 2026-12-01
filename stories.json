@@ -3505,5 +3505,29 @@
    "{benny} smiles with {adam} and {maya}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_shares_toys_146",
+  "title": "Benny Shares Toys 🎀",
+  "theme": "moral",
+  "moral": "Sharing makes everyone happy.",
+  "lines": [
+   "Wow, {benny} got new toys!",
+   "He played alone.",
+   "Then {adam} came.",
+   "He wanted to play.",
+   "But {benny} said no.",
+   "Then {benny} felt sad.",
+   "He shared his toys.",
+   "Sharing makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} playing alone.",
+   "{adam} looking at {benny}.",
+   "{benny} and {adam} playing together.",
+   "{maya} and {lina} joining in.",
+   "{benny} smiling with friends."
+  ],
+  "ai": true
  }
 ]
