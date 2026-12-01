@@ -3481,5 +3481,29 @@
    "{benny} and friends playing."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_honest_find_145",
+  "title": "Benny's Honest Find 🐰",
+  "theme": "moral",
+  "moral": "Honesty is always the best choice.",
+  "lines": [
+   "Something shiny caught {benny}'s eye.",
+   "He picked it up quickly.",
+   "It was a pretty necklace.",
+   "{benny} wondered who owned it.",
+   "He asked {adam} for help.",
+   "They looked everywhere together.",
+   "The owner was very happy.",
+   "Honesty is always the best choice."
+  ],
+  "scenes": [
+   "{benny} finds something shiny.",
+   "{benny} shows {adam} the necklace.",
+   "{benny} and {adam} search together.",
+   "{benny} returns the necklace.",
+   "{benny} smiles with {adam} and {maya}"
+  ],
+  "ai": true
  }
 ]
