@@ -3529,5 +3529,29 @@
    "{benny} smiling with friends."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_brave_jump_147",
+  "title": "Benny's Brave Jump 🦸",
+  "theme": "moral",
+  "moral": "Courage helps us overcome fears.",
+  "lines": [
+   "Suddenly, {benny} faced a big cliff.",
+   "He wanted to jump so high.",
+   "But fear held him back.",
+   "Then {adam} encouraged him.",
+   "So {benny} took a deep breath.",
+   "And jumped with all his might.",
+   "He felt proud of himself.",
+   "Courage helps us overcome fears."
+  ],
+  "scenes": [
+   "{benny} standing at cliff edge.",
+   "{benny} looking up at {adam}.",
+   "{benny} taking a deep breath.",
+   "{benny} jumping high in air.",
+   "{benny} smiling with {adam}."
+  ],
+  "ai": true
  }
 ]
