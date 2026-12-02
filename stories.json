@@ -3553,5 +3553,29 @@
    "{benny} smiling with {adam}."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_build_together_148",
+  "title": "Friends Build Together 🌆",
+  "theme": "moral",
+  "moral": "Teamwork makes the dream work.",
+  "lines": [
+   "Big storm hits town.",
+   "Trees fall down everywhere.",
+   "People need help now.",
+   "Everyone works together.",
+   "They lift and carry.",
+   "Town is clean again.",
+   "People are very happy.",
+   "Teamwork makes the dream work."
+  ],
+  "scenes": [
+   "{benny} and {adam} see storm.",
+   "{maya} and {lina} help clean.",
+   "{benny} lifts heavy tree.",
+   "{adam} and {maya} carry branches.",
+   "{lina} smiles at clean town."
+  ],
+  "ai": true
  }
 ]
