@@ -3577,5 +3577,29 @@
    "{lina} smiles at clean town."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_says_sorry_149",
+  "title": "Benny Says Sorry 🐰",
+  "theme": "moral",
+  "moral": "Saying sorry makes everything okay.",
+  "lines": [
+   "Oh no, {benny} broke it!",
+   "He felt very sad.",
+   "He went to {adam}.",
+   "Told him what happened.",
+   "Felt bad for mistake.",
+   "Wanted to make right.",
+   "Asked for forgiveness.",
+   "Saying sorry makes everything okay."
+  ],
+  "scenes": [
+   "{benny} holding broken toy",
+   "{benny} looking sad alone",
+   "{benny} talking to {adam}",
+   "{adam} listening to {benny}",
+   "{benny} and {adam} hugging"
+  ],
+  "ai": true
  }
 ]
