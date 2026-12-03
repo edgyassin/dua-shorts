@@ -3625,5 +3625,29 @@
    "{benny} and friends share toys."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_help_each_other_151",
+  "title": "Friends Help Each Other 🐰",
+  "theme": "moral",
+  "moral": "Helping friends makes everyone happy.",
+  "lines": [
+   "Something unexpected happened!",
+   "It was a big storm.",
+   "Everyone was scared.",
+   "Then {benny} had an idea.",
+   "He called {adam} and {maya}.",
+   "They worked together quickly.",
+   "The storm passed soon.",
+   "Helping friends makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} looking surprised.",
+   "{adam} and {maya} helping {benny}.",
+   "{lina} watching {benny} and friends.",
+   "{benny} and friends working together.",
+   "{benny} smiling with friends."
+  ],
+  "ai": true
  }
 ]
