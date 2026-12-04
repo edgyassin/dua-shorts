@@ -3649,5 +3649,29 @@
    "{benny} smiling with friends."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_build_a_bridge_152",
+  "title": "Friends Build a Bridge 🌉",
+  "theme": "moral",
+  "moral": "Teamwork helps achieve big goals.",
+  "lines": [
+   "Big storm coming!",
+   "Everyone must help.",
+   "Gather strong rocks.",
+   "Build a strong bridge.",
+   "Work together now.",
+   "Use long sticks too.",
+   "Almost done now.",
+   "Teamwork helps achieve big goals."
+  ],
+  "scenes": [
+   "{benny} and {adam} running",
+   "{maya} and {lina} gathering rocks",
+   "{benny} and {adam} building bridge",
+   "{maya} and {lina} adding sticks",
+   "{benny} and friends finishing bridge"
+  ],
+  "ai": true
  }
 ]
