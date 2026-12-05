@@ -3746,5 +3746,29 @@
    "{benny} and {lina} building."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_shares_toys_156",
+  "title": "Benny Shares Toys 🎀",
+  "theme": "moral",
+  "moral": "Sharing makes everyone happy.",
+  "lines": [
+   "Oh no, toys are everywhere!",
+   "Toys belong to {benny}.",
+   "{benny} has many toys.",
+   "{adam} wants to play.",
+   "{benny} shares toys.",
+   "{maya} and {lina} join.",
+   "Everyone plays together.",
+   "Sharing makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} plays alone.",
+   "{benny} and {adam} play.",
+   "{maya} and {lina} watch.",
+   "{benny} shares with {maya}.",
+   "{benny}, {adam}, {maya}, {lina} play together."
+  ],
+  "ai": true
  }
 ]
