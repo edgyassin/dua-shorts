@@ -3721,5 +3721,30 @@
    "{benny} smiles with happy friends."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_shares_blocks_155",
+  "title": "Benny Shares Blocks 🧮",
+  "theme": "moral",
+  "moral": "Sharing makes everyone happy.",
+  "lines": [
+   "Wow, {benny} got new blocks!",
+   "He built a tall castle.",
+   "His friend {lina} wanted blocks.",
+   "But {benny} didn't want share.",
+   "{lina} was very sad now.",
+   "Then {benny} felt bad too.",
+   "He shared blocks with {lina}.",
+   "Now they build together.",
+   "Sharing makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} holding blocks.",
+   "{lina} looking at {benny}.",
+   "{benny} and {lina} playing.",
+   "{benny} sharing blocks.",
+   "{benny} and {lina} building."
+  ],
+  "ai": true
  }
 ]
