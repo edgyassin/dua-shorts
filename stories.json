@@ -3770,5 +3770,29 @@
    "{benny}, {adam}, {maya}, {lina} play together."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_are_helpful_157",
+  "title": "Friends Are Helpful 🐰",
+  "theme": "moral",
+  "moral": "Helping friends makes everyone happy.",
+  "lines": [
+   "Something unexpected happened!",
+   "Everyone was confused.",
+   "Then {benny} helped.",
+   "Others joined in too.",
+   "Together they found a solution.",
+   "Everyone was relieved.",
+   "They all worked as a team.",
+   "Helping friends makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} and {adam} playing.",
+   "{maya} and {lina} watching.",
+   "{benny} and {adam} helping.",
+   "{maya} and {lina} joining in.",
+   "{benny}, {adam}, {maya}, and {lina} smiling."
+  ],
+  "ai": true
  }
 ]
