@@ -3842,5 +3842,29 @@
    "{lina} smiling at the big castle"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_helps_animals_160",
+  "title": "Benny Helps Animals 🐰",
+  "theme": "moral",
+  "moral": "Being kind to animals is important",
+  "lines": [
+   "Animals need our help now",
+   "Benny finds a hurt bird",
+   "{benny} gives it food and water",
+   "{benny} makes a safe nest",
+   "{adam} and {maya} visit {benny}",
+   "They learn to care for animals",
+   "{lina} joins to help the bird",
+   "Kindness to animals is key"
+  ],
+  "scenes": [
+   "{benny} running to help animals",
+   "{benny} holding a bird with {adam} and {maya}",
+   "{benny} and {lina} making a nest together",
+   "{benny} and friends giving food to animals",
+   "{benny} smiling with happy animals"
+  ],
+  "ai": true
  }
 ]
