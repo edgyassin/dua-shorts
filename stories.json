@@ -3818,5 +3818,29 @@
    "{benny} hugging friends."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_shares_blocks_159",
+  "title": "Benny Shares Blocks 🧮",
+  "theme": "moral",
+  "moral": "Sharing makes everyone happy.",
+  "lines": [
+   "Something shiny caught {benny}'s eye.",
+   "He found colorful blocks.",
+   "Blocks were perfect for building.",
+   "But {adam} wanted to build too.",
+   "Then {maya} asked to join.",
+   "They built a big castle together.",
+   "Everyone was happy building.",
+   "Sharing makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} finding blocks",
+   "{benny} and {adam} building",
+   "{maya} joining {benny} and {adam}",
+   "{benny}, {adam}, and {maya} building together",
+   "{lina} smiling at the big castle"
+  ],
+  "ai": true
  }
 ]
