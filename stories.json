@@ -3794,5 +3794,29 @@
    "{benny}, {adam}, {maya}, and {lina} smiling."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_thankful_day_158",
+  "title": "Benny's Thankful Day 🌞",
+  "theme": "moral",
+  "moral": "Gratitude makes us happy.",
+  "lines": [
+   "Sunshine fills {benny} home.",
+   "He finds yummy breakfast.",
+   "Fresh juice is waiting.",
+   "Friends come to play.",
+   "They run in the park.",
+   "Laughter fills the air.",
+   "Hugs all around friends.",
+   "Gratitude makes us happy."
+  ],
+  "scenes": [
+   "{benny} in sunny room.",
+   "{benny} with {adam} eating.",
+   "{maya} and {lina} playing.",
+   "{benny} and friends running.",
+   "{benny} hugging friends."
+  ],
+  "ai": true
  }
 ]
