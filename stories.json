@@ -3866,5 +3866,29 @@
    "{benny} smiling with happy animals"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_build_together_161",
+  "title": "Friends Build Together 🌆",
+  "theme": "moral",
+  "moral": "Teamwork makes the dream work.",
+  "lines": [
+   "Big storm hits town!",
+   "Everyone needs help.",
+   "People work together.",
+   "They fix broken things.",
+   "Town is happy again.",
+   "Everyone is proud.",
+   "They did great job.",
+   "Teamwork makes dream work."
+  ],
+  "scenes": [
+   "{benny} and {adam} running",
+   "{maya} and {lina} helping",
+   "{benny} and {adam} building",
+   "{maya} and {lina} painting",
+   "{benny} and friends celebrating"
+  ],
+  "ai": true
  }
 ]
