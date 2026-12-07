@@ -3890,5 +3890,29 @@
    "{benny} and friends celebrating"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_planting_day_162",
+  "title": "Benny's Big Planting Day 🌱",
+  "theme": "moral",
+  "moral": "Patience helps things grow.",
+  "lines": [
+   "Something amazing happens today!",
+   "Benny gets new seeds.",
+   "He plants with care.",
+   "Watering is next step.",
+   "Waiting starts now.",
+   "Days pass very slowly.",
+   "Growth is finally seen.",
+   "Patience helps things grow."
+  ],
+  "scenes": [
+   "{benny} holds seeds.",
+   "{benny} plants seeds.",
+   "{benny} waters plants.",
+   "{benny} waits patiently.",
+   "{benny} sees growth."
+  ],
+  "ai": true
  }
 ]
