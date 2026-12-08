@@ -3914,5 +3914,29 @@
    "{benny} sees growth."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_build_together_163",
+  "title": "Friends Build Together 🌆",
+  "theme": "moral",
+  "moral": "Teamwork helps achieve big goals.",
+  "lines": [
+   "Something big is happening!",
+   "Everyone is working together.",
+   "The sun is shining brightly.",
+   "Blocks are being stacked high.",
+   "A beautiful castle emerges.",
+   "Everyone is smiling proudly.",
+   "The castle is almost finished.",
+   "Teamwork helps achieve big goals."
+  ],
+  "scenes": [
+   "{'image': '{benny} and {lina} carrying blocks'}",
+   "{'image': '{adam} and {maya} building tower'}",
+   "{'image': '{benny} and {lina} adding windows'}",
+   "{'image': '{adam} and {maya} making flag'}",
+   "{'image': '{benny}, {lina}, {adam}, and {maya} standing together'}"
+  ],
+  "ai": true
  }
 ]
