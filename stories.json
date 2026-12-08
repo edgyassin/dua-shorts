@@ -3938,5 +3938,29 @@
    "{'image': '{benny}, {lina}, {adam}, and {maya} standing together'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_sorry_makes_friends_smile_164",
+  "title": "Sorry Makes Friends Smile 😊",
+  "theme": "moral",
+  "moral": "Saying sorry fixes friendships.",
+  "lines": [
+   "Something broke at {benny}'s house.",
+   "{benny} felt sad and sorry.",
+   "He said sorry to {adam}.",
+   "{adam} forgave {benny}.",
+   "They hugged each other.",
+   "{benny} and {adam} played.",
+   "{maya} and {lina} joined.",
+   "Saying sorry fixes friendships."
+  ],
+  "scenes": [
+   "{benny} looking sad at broken toy",
+   "{benny} saying sorry to {adam}",
+   "{adam} hugging {benny}",
+   "{benny} and {adam} playing together",
+   "{maya} and {lina} playing with {benny} and {adam}"
+  ],
+  "ai": true
  }
 ]
