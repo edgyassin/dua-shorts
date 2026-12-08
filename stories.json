@@ -3962,5 +3962,29 @@
    "{maya} and {lina} playing with {benny} and {adam}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_honest_find_165",
+  "title": "Benny's Honest Find 🐰",
+  "theme": "moral",
+  "moral": "Honesty is always the best choice.",
+  "lines": [
+   "Something shiny fell!",
+   "It was a coin.",
+   "Found by {benny}.",
+   "He looked around.",
+   "Saw {adam} crying.",
+   "Returned the coin.",
+   "Made {adam} smile.",
+   "Honesty is best."
+  ],
+  "scenes": [
+   "{benny} finds coin.",
+   "{benny} looks around.",
+   "{benny} sees {adam}.",
+   "{benny} returns coin.",
+   "{benny} and {adam} smile."
+  ],
+  "ai": true
  }
 ]
