@@ -4010,5 +4010,29 @@
    "{'image': '{benny} smiling at blooming garden'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_helping_hands_167",
+  "title": "Helping Hands 🐰",
+  "theme": "moral",
+  "moral": "Helping parents makes them happy.",
+  "lines": [
+   "Something special happened today!",
+   "Mom was very busy.",
+   "She needed some help.",
+   "Then {benny} appeared.",
+   "He wanted to assist.",
+   "Together they cleaned.",
+   "Mom smiled at {benny}.",
+   "Helping parents makes them happy."
+  ],
+  "scenes": [
+   "{benny} and mom in kitchen.",
+   "{adam} and {maya} watching.",
+   "{lina} and {benny} cleaning.",
+   "{benny} holding a broom.",
+   "{benny} and mom hugging."
+  ],
+  "ai": true
  }
 ]
