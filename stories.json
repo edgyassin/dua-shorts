@@ -3986,5 +3986,29 @@
    "{benny} and {adam} smile."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_garden_surprise_166",
+  "title": "Benny's Garden Surprise 🌱",
+  "theme": "moral",
+  "moral": "Patience helps things grow beautifully.",
+  "lines": [
+   "Something amazing happened!",
+   "It was sunny today.",
+   "The birds sang sweetly.",
+   "The flowers bloomed slowly.",
+   "The garden grew every day.",
+   "Waiting was hard sometimes.",
+   "But it was worth waiting.",
+   "Patience helps things grow beautifully."
+  ],
+  "scenes": [
+   "{'image': '{benny} planting seeds'}",
+   "{'image': '{benny} watering plants'}",
+   "{'image': '{benny} and {lina} watching flowers'}",
+   "{'image': '{benny} and {lina} picking flowers'}",
+   "{'image': '{benny} smiling at blooming garden'}"
+  ],
+  "ai": true
  }
 ]
