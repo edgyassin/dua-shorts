@@ -4058,5 +4058,29 @@
    "{benny}, {adam}, {maya}, and {lina} hugging and laughing."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_apologizes_169",
+  "title": "Benny Apologizes 🐰",
+  "theme": "moral",
+  "moral": "Saying sorry fixes friendships.",
+  "lines": [
+   "Oh no, {benny} hurt {adam}!",
+   "He felt very sad.",
+   "Wanted to make it right.",
+   "Thought about what to do.",
+   "Decided to say sorry.",
+   "Ran to {adam}'s house.",
+   "Found {adam} and {maya}.",
+   "Saying sorry fixes friendships."
+  ],
+  "scenes": [
+   "{benny} looking sad.",
+   "{benny} running to {adam}'s house.",
+   "{benny} and {adam} talking.",
+   "{benny} hugging {adam} and {maya}.",
+   "{benny}, {adam}, and {maya} smiling together."
+  ],
+  "ai": true
  }
 ]
