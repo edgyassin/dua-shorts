@@ -4034,5 +4034,29 @@
    "{benny} and mom hugging."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_helping_hand_168",
+  "title": "Benny's Helping Hand 🐰",
+  "theme": "moral",
+  "moral": "Kindness helps everyone feel happy and loved.",
+  "lines": [
+   "Something amazing happened today!",
+   "Benny felt happy inside.",
+   "He wanted to help someone.",
+   "He thought of his friend {adam}.",
+   "He ran to {adam}'s house.",
+   "He saw {adam} and {maya} struggling.",
+   "{benny} and {lina} helped them.",
+   "Kindness helps everyone feel happy and loved."
+  ],
+  "scenes": [
+   "{benny} running with a big smile.",
+   "{adam} and {maya} carrying heavy boxes.",
+   "{benny} and {lina} helping {adam} and {maya}.",
+   "{adam}, {maya}, {benny}, and {lina} working together.",
+   "{benny}, {adam}, {maya}, and {lina} hugging and laughing."
+  ],
+  "ai": true
  }
 ]
