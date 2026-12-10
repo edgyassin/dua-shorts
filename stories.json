@@ -4082,5 +4082,29 @@
    "{benny}, {adam}, and {maya} smiling together."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_sharing_is_caring_170",
+  "title": "Sharing is Caring 🐰",
+  "theme": "moral",
+  "moral": "Sharing makes everyone happy.",
+  "lines": [
+   "Something special happened today!",
+   "Benny found a big box.",
+   "He wanted it all alone.",
+   "But then he thought again.",
+   "He decided to share it.",
+   "His friends were very happy.",
+   "They all played together now.",
+   "Sharing makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} holding a big box",
+   "{benny} and {adam} playing together",
+   "{benny} sharing with {maya} and {lina}",
+   "{benny} and friends building something",
+   "{benny} smiling with happy friends"
+  ],
+  "ai": true
  }
 ]
