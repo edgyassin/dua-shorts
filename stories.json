@@ -4154,5 +4154,29 @@
    "{benny} smiles proudly"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_climb_173",
+  "title": "Benny's Big Climb 🏔️",
+  "theme": "moral",
+  "moral": "Not giving up leads to success.",
+  "lines": [
+   "Wow, a big mountain!",
+   "Sun is shining bright.",
+   "Birds are singing sweet.",
+   "Everyone is very tired.",
+   "But {benny} keeps going.",
+   "He reaches the top.",
+   "Views are incredibly beautiful.",
+   "Not giving up leads to success."
+  ],
+  "scenes": [
+   "{benny} at mountain base.",
+   "{benny} climbing steep hill.",
+   "{benny} resting with {lina}.",
+   "{benny} and {lina} running.",
+   "{benny} and {lina} celebrating."
+  ],
+  "ai": true
  }
 ]
