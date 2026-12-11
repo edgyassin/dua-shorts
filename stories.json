@@ -4106,5 +4106,29 @@
    "{benny} smiling with happy friends"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_loves_pets_171",
+  "title": "Benny Loves Pets 🐰",
+  "theme": "moral",
+  "moral": "Being kind to animals is important.",
+  "lines": [
+   "Oh no, a kitten is stuck!",
+   "Benny runs to help the kitten.",
+   "He gently lifts the kitten up.",
+   "The kitten purrs with joy now.",
+   "Benny gives the kitten food.",
+   "The kitten eats and feels better.",
+   "Benny plays with the happy kitten.",
+   "Being kind to animals is important."
+  ],
+  "scenes": [
+   "{benny} sees a stuck kitten.",
+   "{benny} lifts the kitten gently.",
+   "{benny} and kitten play together.",
+   "{benny} gives kitten yummy food.",
+   "{benny} smiles at happy kitten."
+  ],
+  "ai": true
  }
 ]
