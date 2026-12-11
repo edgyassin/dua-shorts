@@ -4130,5 +4130,29 @@
    "{benny} smiles at happy kitten."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_courage_172",
+  "title": "Benny's Big Courage 🦸",
+  "theme": "moral",
+  "moral": "Courage helps us overcome fears.",
+  "lines": [
+   "Something big happened!",
+   "Benny felt scared.",
+   "He took a breath.",
+   "Then he acted.",
+   "He faced his fear.",
+   "It was not so bad.",
+   "He felt proud.",
+   "Courage helps us overcome fears."
+  ],
+  "scenes": [
+   "{benny} looks surprised",
+   "{benny} stands alone",
+   "{benny} takes a breath",
+   "{benny} and {adam} walk",
+   "{benny} smiles proudly"
+  ],
+  "ai": true
  }
 ]
