@@ -4202,5 +4202,29 @@
    "{'image': '{benny} smiling with surprise'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_try_175",
+  "title": "Benny's Big Try 🏋️",
+  "theme": "moral",
+  "moral": "Not giving up leads to success.",
+  "lines": [
+   "Something is hard!",
+   "Try again.",
+   "Keep going.",
+   "Get help.",
+   "Feel proud.",
+   "Learn more.",
+   "Grow strong.",
+   "Not giving up leads to success."
+  ],
+  "scenes": [
+   "{benny} runs.",
+   "{benny} and {adam} climb.",
+   "{maya} and {lina} watch.",
+   "{benny} and {adam} reach top.",
+   "{benny} smiles."
+  ],
+  "ai": true
  }
 ]
