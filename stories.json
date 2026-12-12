@@ -4226,5 +4226,29 @@
    "{benny} smiles."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_sorry_day_176",
+  "title": "Benny's Sorry Day 🐰",
+  "theme": "moral",
+  "moral": "Saying sorry fixes friends",
+  "lines": [
+   "Oh no, accident happened!",
+   "Toys are broken now",
+   "Everyone is very sad",
+   "Something must be done",
+   "Fixing is not enough",
+   "Feelings are still hurt",
+   "Apology is the key",
+   "Saying sorry fixes friends"
+  ],
+  "scenes": [
+   "{benny} playing with blocks",
+   "{benny} and {adam} fighting",
+   "{benny} crying with broken toys",
+   "{benny} hugging {adam}",
+   "{benny} smiling with {adam}"
+  ],
+  "ai": true
  }
 ]
