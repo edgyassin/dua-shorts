@@ -4178,5 +4178,29 @@
    "{benny} and {lina} celebrating."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_surprise_174",
+  "title": "Benny's Big Surprise 🎁",
+  "theme": "moral",
+  "moral": "Patience is a virtue that helps us achieve our goals.",
+  "lines": [
+   "Something exciting is happening.",
+   "It's a beautiful day.",
+   "The sun is shining.",
+   "Everyone is happy.",
+   "Waiting is hard.",
+   "But it's almost time.",
+   "The wait is over.",
+   "Patience is a virtue."
+  ],
+  "scenes": [
+   "{'image': '{benny} waiting at door'}",
+   "{'image': '{benny} and {lina} looking at sky'}",
+   "{'image': '{benny} sitting on bench'}",
+   "{'image': '{benny} and {lina} playing'}",
+   "{'image': '{benny} smiling with surprise'}"
+  ],
+  "ai": true
  }
 ]
