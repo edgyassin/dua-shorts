@@ -4274,5 +4274,29 @@
    "{lina} and {benny} hug"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_honest_choice_178",
+  "title": "Benny's Honest Choice 🐰",
+  "theme": "moral",
+  "moral": "Honesty is always the best choice.",
+  "lines": [
+   "Something shiny caught {benny}'s eye.",
+   "He found a pretty coin.",
+   "It wasn't his, so he thought.",
+   "He wanted to keep it, but felt bad.",
+   "He decided to ask around.",
+   "He showed it to {adam}.",
+   "Together they found the owner.",
+   "Honesty is always the best choice."
+  ],
+  "scenes": [
+   "{benny} looking at coin.",
+   "{benny} showing coin to {adam}.",
+   "{benny} and {adam} asking around.",
+   "{benny} returning coin to owner.",
+   "{benny} smiling with {adam}."
+  ],
+  "ai": true
  }
 ]
