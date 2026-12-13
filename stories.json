@@ -4298,5 +4298,29 @@
    "{benny} smiling with {adam}."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_honesty_is_golden_179",
+  "title": "Honesty is Golden 🌟",
+  "theme": "moral",
+  "moral": "Honesty is always the best choice.",
+  "lines": [
+   "Something shiny caught {benny}'s eye.",
+   "{benny} found a lost coin.",
+   "{benny} thought about keeping it.",
+   "But then {benny} felt bad.",
+   "{benny} decided to ask {adam} for help.",
+   "They looked for the coin's owner together.",
+   "{maya} and {lina} joined the search.",
+   "Honesty is always the best choice."
+  ],
+  "scenes": [
+   "{benny} looking at something shiny on the ground.",
+   "{benny} and {adam} searching for the coin's owner.",
+   "{maya} and {lina} asking people if they lost a coin.",
+   "{benny} and friends finding the coin's happy owner.",
+   "{benny}, {adam}, {maya}, and {lina} smiling together."
+  ],
+  "ai": true
  }
 ]
