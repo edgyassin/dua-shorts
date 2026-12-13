@@ -4250,5 +4250,29 @@
    "{benny} smiling with {adam}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_honesty_shines_177",
+  "title": "Honesty Shines 🌟",
+  "theme": "moral",
+  "moral": "Honesty is always the best choice.",
+  "lines": [
+   "Something sparkled",
+   "in {benny}'s pocket",
+   "He found money",
+   "on the ground",
+   "He thought deeply",
+   "Then decided",
+   "To return it",
+   "Honesty is always best"
+  ],
+  "scenes": [
+   "{benny} finds money",
+   "{benny} thinks deeply",
+   "{benny} returns money",
+   "{adam} and {maya} smile",
+   "{lina} and {benny} hug"
+  ],
+  "ai": true
  }
 ]
