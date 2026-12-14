@@ -4370,5 +4370,29 @@
    "{'image': '{benny} and friends hugging'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_sorry_fixes_everything_182",
+  "title": "Sorry Fixes Everything 😊",
+  "theme": "moral",
+  "moral": "Saying sorry fixes hurt feelings.",
+  "lines": [
+   "Oh no, accident happened!",
+   "Toys are broken now.",
+   "Someone is very sad.",
+   "Needs to say sorry.",
+   "Fixes hurt feelings fast.",
+   "Makes new friends happy.",
+   "Everyone smiles again.",
+   "Saying sorry fixes hurt feelings."
+  ],
+  "scenes": [
+   "{benny} and {lina} playing",
+   "{benny} broke {lina}'s toy",
+   "{lina} is crying now",
+   "{benny} says sorry to {lina}",
+   "{benny} and {lina} hug"
+  ],
+  "ai": true
  }
 ]
