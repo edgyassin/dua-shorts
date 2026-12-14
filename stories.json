@@ -4322,5 +4322,29 @@
    "{benny}, {adam}, {maya}, and {lina} smiling together."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_loves_pets_180",
+  "title": "Benny Loves Pets 🐰",
+  "theme": "moral",
+  "moral": "Being kind to animals is important.",
+  "lines": [
+   "Something fluffy is coming!",
+   "It is a cute puppy.",
+   "The puppy is lost.",
+   "It needs help now.",
+   "We must be kind.",
+   "Give food and water.",
+   "Make the puppy happy.",
+   "Kindness helps animals."
+  ],
+  "scenes": [
+   "{'image': '{benny} holding puppy'}",
+   "{'image': '{adam} and {maya} playing'}",
+   "{'image': '{lina} giving water'}",
+   "{'image': '{benny} with happy puppy'}",
+   "{'image': '{benny} hugging puppy'}"
+  ],
+  "ai": true
  }
 ]
