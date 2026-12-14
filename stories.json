@@ -4346,5 +4346,29 @@
    "{'image': '{benny} hugging puppy'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_happy_thanks_181",
+  "title": "Benny's Happy Thanks 🙏",
+  "theme": "moral",
+  "moral": "Gratitude makes everyone happy",
+  "lines": [
+   "Something special happened!",
+   "Sun shone brightly today",
+   "Birds sang sweet songs",
+   "Kids played outside",
+   "Toys were shared freely",
+   "Smiles filled the air",
+   "Laughter echoed loudly",
+   "Gratitude makes everyone happy"
+  ],
+  "scenes": [
+   "{'image': '{benny} playing with {adam}'}",
+   "{'image': '{maya} and {lina} sharing toys'}",
+   "{'image': '{benny} helping {adam}'}",
+   "{'image': '{lina} and {maya} smiling together'}",
+   "{'image': '{benny} and friends hugging'}"
+  ],
+  "ai": true
  }
 ]
