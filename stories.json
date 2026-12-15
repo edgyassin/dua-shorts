@@ -4394,5 +4394,29 @@
    "{benny} and {lina} hug"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_shares_fun_183",
+  "title": "Benny Shares Fun 🎉",
+  "theme": "moral",
+  "moral": "Sharing makes everyone happy",
+  "lines": [
+   "Oh no, toys are everywhere!",
+   "Friends want to play together",
+   "Toys are not being shared",
+   "Everyone is very sad now",
+   "Benny has an idea suddenly",
+   "He decides to share toys",
+   "Friends are happy again now",
+   "Sharing makes everyone happy"
+  ],
+  "scenes": [
+   "{benny} plays with blocks",
+   "{adam} and {maya} want toys",
+   "{benny} holds all toys tight",
+   "{lina} smiles at {benny}",
+   "{benny} shares toys with friends"
+  ],
+  "ai": true
  }
 ]
