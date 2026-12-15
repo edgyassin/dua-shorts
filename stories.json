@@ -4418,5 +4418,31 @@
    "{benny} shares toys with friends"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_shares_blocks_184",
+  "title": "Benny Shares Blocks 🧮",
+  "theme": "moral",
+  "moral": "Sharing is caring for friends.",
+  "lines": [
+   "Something fun happens today!",
+   "Toys are everywhere.",
+   "Friends come to play.",
+   "Everyone wants blocks.",
+   "But {benny} has them.",
+   "He decides to share.",
+   "Everyone builds together.",
+   "Sharing makes friends happy.",
+   "Friends play with blocks.",
+   "Sharing is caring."
+  ],
+  "scenes": [
+   "{benny} plays alone.",
+   "{adam} and {maya} arrive.",
+   "{benny} holds blocks.",
+   "{benny} shares blocks.",
+   "{benny} and friends build."
+  ],
+  "ai": true
  }
 ]
