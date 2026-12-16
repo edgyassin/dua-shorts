@@ -4468,5 +4468,29 @@
    "{benny} smiling with happy friends"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_work_together_186",
+  "title": "Friends Work Together 🤝",
+  "theme": "moral",
+  "moral": "Teamwork makes the dream work.",
+  "lines": [
+   "Something big is happening!",
+   "Everyone is working together.",
+   "They are building a park.",
+   "It will have swings and slides.",
+   "They need to finish it today.",
+   "They are all doing their part.",
+   "The park is finally finished.",
+   "Teamwork makes the dream work."
+  ],
+  "scenes": [
+   "{'image': '{benny} and {adam} carrying bricks'}",
+   "{'image': '{maya} and {lina} painting a fence'}",
+   "{'image': '{benny} and {adam} building a swing'}",
+   "{'image': '{maya} and {lina} making a slide'}",
+   "{'image': '{benny}, {adam}, {maya}, and {lina} playing together'}"
+  ],
+  "ai": true
  }
 ]
