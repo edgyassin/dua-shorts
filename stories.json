@@ -4564,5 +4564,29 @@
    "{benny} reaching the top happily."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_try_190",
+  "title": "Benny's Big Try 🏋️",
+  "theme": "moral",
+  "moral": "Not giving up leads to success.",
+  "lines": [
+   "Wow, a big hill!",
+   "Benny wants to climb.",
+   "He starts to run.",
+   "But stops to rest.",
+   "He tries again.",
+   "And again, and again.",
+   "Benny reaches top.",
+   "Not giving up leads to success."
+  ],
+  "scenes": [
+   "{benny} at hill",
+   "{benny} running up",
+   "{benny} resting down",
+   "{benny} running again",
+   "{benny} at top"
+  ],
+  "ai": true
  }
 ]
