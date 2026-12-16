@@ -4516,5 +4516,29 @@
    "{benny} and friends saying Alhamdulillah."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_helps_friends_188",
+  "title": "Benny Helps Friends 🐰",
+  "theme": "moral",
+  "moral": "Being kind to animals is important.",
+  "lines": [
+   "Something is wrong!",
+   "Animals are hurt.",
+   "We must help.",
+   "Let's give food.",
+   "And fresh water.",
+   "They feel better.",
+   "We are happy.",
+   "Kindness helps animals."
+  ],
+  "scenes": [
+   "{benny} finds animals",
+   "{adam} and {maya} run",
+   "{benny} gives food",
+   "{lina} pours water",
+   "{benny} smiles"
+  ],
+  "ai": true
  }
 ]
