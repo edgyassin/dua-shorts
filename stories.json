@@ -4492,5 +4492,29 @@
    "{'image': '{benny}, {adam}, {maya}, and {lina} playing together'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_day_187",
+  "title": "Benny's Kind Day 🌞",
+  "theme": "moral|islamic",
+  "moral": "Saying Bismillah and being kind is important.",
+  "lines": [
+   "Sun rises over happy town.",
+   "{benny} eats breakfast with family.",
+   "They say Bismillah before eating.",
+   "{benny} shares food with {adam}.",
+   "They give charity to poor people.",
+   "{maya} and {lina} join in helping.",
+   "Everyone says Alhamdulillah for blessings.",
+   "Saying Bismillah and being kind is important."
+  ],
+  "scenes": [
+   "{benny} and family having breakfast.",
+   "{benny} sharing food with {adam}.",
+   "{maya} and {lina} giving charity.",
+   "{benny} and friends helping together.",
+   "{benny} and friends saying Alhamdulillah."
+  ],
+  "ai": true
  }
 ]
