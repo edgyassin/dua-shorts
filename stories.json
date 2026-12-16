@@ -4540,5 +4540,29 @@
    "{benny} smiles"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_try_189",
+  "title": "Benny's Big Try 🏋️",
+  "theme": "moral",
+  "moral": "Not giving up is important.",
+  "lines": [
+   "Something shiny caught {benny}'s eye.",
+   "He wanted to climb up high.",
+   "He tried and tried again.",
+   "But kept falling down.",
+   "He didn't give up though.",
+   "Kept going with big cheer.",
+   "Finally reached the top.",
+   "Not giving up is important."
+  ],
+  "scenes": [
+   "{benny} looking up at mountain.",
+   "{benny} climbing with determination.",
+   "{benny} falling down slowly.",
+   "{benny} getting back up again.",
+   "{benny} reaching the top happily."
+  ],
+  "ai": true
  }
 ]
