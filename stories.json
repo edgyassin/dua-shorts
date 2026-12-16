@@ -4444,5 +4444,29 @@
    "{benny} and friends build."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_dream_185",
+  "title": "Benny's Big Dream 🌟",
+  "theme": "moral",
+  "moral": "Not giving up leads to success.",
+  "lines": [
+   "Something amazing happens today!",
+   "{benny} finds a big hill.",
+   "He wants to climb it now.",
+   "But it's very steep and high.",
+   "He tries and tries again strong.",
+   "{benny} reaches the top finally.",
+   "He feels proud and happy now.",
+   "Not giving up leads to success."
+  ],
+  "scenes": [
+   "{benny} looking at big hill",
+   "{benny} climbing the hill slowly",
+   "{benny} resting on the hill",
+   "{benny} reaching the top of hill",
+   "{benny} smiling with happy friends"
+  ],
+  "ai": true
  }
 ]
