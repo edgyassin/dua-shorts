@@ -4612,5 +4612,29 @@
    "{benny} achieving goal."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_courage_192",
+  "title": "Benny's Big Courage 🦸",
+  "theme": "moral",
+  "moral": "Courage helps us overcome fears",
+  "lines": [
+   "Something big happened!",
+   "It was dark outside",
+   "Everyone felt scared",
+   "But {benny} stood up",
+   "He walked forward slowly",
+   "Found a hidden path",
+   "Led friends to safety",
+   "Courage helps us overcome fears"
+  ],
+  "scenes": [
+   "{benny} in a dark forest",
+   "{benny} standing up to friends",
+   "{benny} walking forward slowly",
+   "{adam} and {maya} following {benny}",
+   "{lina} and friends cheering {benny}"
+  ],
+  "ai": true
  }
 ]
