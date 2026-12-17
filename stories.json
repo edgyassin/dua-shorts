@@ -4588,5 +4588,29 @@
    "{benny} at top"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_wait_191",
+  "title": "Benny's Big Wait 🐰",
+  "theme": "moral",
+  "moral": "Patience helps us achieve our goals.",
+  "lines": [
+   "Something exciting is coming!",
+   "It will take some time.",
+   "Waiting is hard.",
+   "But it's worth it.",
+   "Good things come slowly.",
+   "We must be patient.",
+   "Patience is a virtue.",
+   "Patience helps us achieve our goals."
+  ],
+  "scenes": [
+   "{benny} looking at clock.",
+   "{benny} and {adam} waiting.",
+   "{maya} and {lina} playing.",
+   "{benny} smiling happily.",
+   "{benny} achieving goal."
+  ],
+  "ai": true
  }
 ]
