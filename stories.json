@@ -4636,5 +4636,29 @@
    "{lina} and friends cheering {benny}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_honesty_wins_193",
+  "title": "Honesty Wins 🌟",
+  "theme": "moral",
+  "moral": "Honesty is the best choice always.",
+  "lines": [
+   "Something shiny fell!",
+   "Found by {benny}.",
+   "Told {adam}.",
+   "Told truth.",
+   "Felt happy.",
+   "Got praise.",
+   "Friends trusted.",
+   "Honesty is best."
+  ],
+  "scenes": [
+   "{'image': '{benny} finds coin'}",
+   "{'image': '{benny} shows {adam}'}",
+   "{'image': '{benny} tells truth'}",
+   "{'image': '{benny} smiles happy'}",
+   "{'image': '{benny} gets praise'}"
+  ],
+  "ai": true
  }
 ]
