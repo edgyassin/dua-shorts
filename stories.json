@@ -4708,5 +4708,29 @@
    "{'image': '{benny} and friends hugging'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_waits_for_cake_196",
+  "title": "Benny Waits for Cake 🎂",
+  "theme": "moral",
+  "moral": "Patience is a great virtue.",
+  "lines": [
+   "Oh no, cake is gone!",
+   "Wait for mom",
+   "She will bake",
+   "New cake is coming",
+   "Be patient",
+   "Good things come",
+   "To those who wait",
+   "Patience is key"
+  ],
+  "scenes": [
+   "{benny} looking sad",
+   "{benny} waiting with {maya}",
+   "{benny} watching mom bake",
+   "{benny} seeing new cake",
+   "{benny} smiling happy"
+  ],
+  "ai": true
  }
 ]
