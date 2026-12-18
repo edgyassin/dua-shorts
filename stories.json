@@ -4660,5 +4660,29 @@
    "{'image': '{benny} gets praise'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_together_194",
+  "title": "Friends Together 🐰",
+  "theme": "moral",
+  "moral": "Friendship makes everything better",
+  "lines": [
+   "Something special happened",
+   "At the playground",
+   "Children played together",
+   "Laughing and having fun",
+   "Making new friends",
+   "Sharing toys and games",
+   "Everyone felt happy",
+   "Friendship makes everything better"
+  ],
+  "scenes": [
+   "{'image': '{benny} and {adam} playing'}",
+   "{'image': '{maya} and {lina} laughing'}",
+   "{'image': '{benny} sharing toys'}",
+   "{'image': '{adam} and {maya} hugging'}",
+   "{'image': '{lina} and {benny} smiling'}"
+  ],
+  "ai": true
  }
 ]
