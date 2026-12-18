@@ -4684,5 +4684,29 @@
    "{'image': '{lina} and {benny} smiling'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_helping_hands_195",
+  "title": "Benny's Helping Hands 🐰",
+  "theme": "moral",
+  "moral": "Kindness helps everyone feel happy and loved.",
+  "lines": [
+   "Something special happened today!",
+   "Sunshine filled the air.",
+   "Birds sang sweet songs.",
+   "Friends played outside.",
+   "Laughter echoed everywhere.",
+   "Smiles were on faces.",
+   "Hearts felt joyful.",
+   "Kindness helps everyone feel happy and loved."
+  ],
+  "scenes": [
+   "{'image': '{benny} and {lina} playing'}",
+   "{'image': '{adam} and {maya} laughing'}",
+   "{'image': '{benny} helping {lina}'}",
+   "{'image': '{adam} and {maya} smiling'}",
+   "{'image': '{benny} and friends hugging'}"
+  ],
+  "ai": true
  }
 ]
