@@ -4732,5 +4732,29 @@
    "{benny} smiling happy"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_deed_197",
+  "title": "Benny's Kind Deed 🐰",
+  "theme": "moral|islamic",
+  "moral": "Being kind and charitable is important.",
+  "lines": [
+   "Oh no, {benny} is hungry!",
+   "He says Bismillah.",
+   "Eats food.",
+   "Says Alhamdulillah.",
+   "Sees {lina}.",
+   "Gives {lina} food.",
+   "She smiles.",
+   "Kindness matters."
+  ],
+  "scenes": [
+   "{benny} holding empty plate.",
+   "{benny} eating with {adam}.",
+   "{benny} giving food to {lina}.",
+   "{lina} smiling at {benny}.",
+   "{benny} and {lina} praying together."
+  ],
+  "ai": true
  }
 ]
