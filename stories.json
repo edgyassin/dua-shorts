@@ -4756,5 +4756,29 @@
    "{benny} and {lina} praying together."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_helping_at_home_198",
+  "title": "Helping at Home 🏠",
+  "theme": "moral",
+  "moral": "Helping parents makes them happy.",
+  "lines": [
+   "Something special happened today!",
+   "It was sunny outside.",
+   "Everyone felt happy.",
+   "They wanted to help.",
+   "They made a big plan.",
+   "They worked together.",
+   "They finished all tasks.",
+   "Helping parents makes them happy."
+  ],
+  "scenes": [
+   "{'image': '{benny} and {adam} cleaning'}",
+   "{'image': '{maya} and {lina} cooking'}",
+   "{'image': '{benny} and {adam} gardening'}",
+   "{'image': '{maya} and {lina} doing laundry'}",
+   "{'image': '{benny} and {adam} hugging parents'}"
+  ],
+  "ai": true
  }
 ]
