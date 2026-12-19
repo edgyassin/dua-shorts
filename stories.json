@@ -4780,5 +4780,31 @@
    "{'image': '{benny} and {adam} hugging parents'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_way_199",
+  "title": "Benny's Kind Way 🌟",
+  "theme": "moral|islamic",
+  "moral": "Being kind and saying Bismillah makes life better.",
+  "lines": [
+   "Oh no, {benny} is hungry!",
+   "He says Bismillah.",
+   "Eats food with {adam}.",
+   "Shares with {maya}.",
+   "Gives charity.",
+   "Feels happy.",
+   "Says Alhamdulillah.",
+   "Being kind helps.",
+   "Says thank you.",
+   "Makes friends smile."
+  ],
+  "scenes": [
+   "{benny} holding empty plate.",
+   "{benny} saying Bismillah.",
+   "{benny} and {adam} eating.",
+   "{benny} sharing with {maya}.",
+   "{benny} giving to {lina}."
+  ],
+  "ai": true
  }
 ]
