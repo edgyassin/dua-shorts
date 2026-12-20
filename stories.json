@@ -4830,5 +4830,29 @@
    "{lina} and {benny} cleaning"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_happy_thanks_201",
+  "title": "Benny's Happy Thanks 🙏",
+  "theme": "moral",
+  "moral": "Gratitude makes us happy.",
+  "lines": [
+   "Oh no, storm destroyed homes!",
+   "People lost their belongings.",
+   "Everyone felt sad.",
+   "Then {benny} had an idea.",
+   "Let's share what we have.",
+   "It made everyone smile.",
+   "They felt happy again.",
+   "Gratitude makes us happy."
+  ],
+  "scenes": [
+   "{benny} looks at destroyed houses.",
+   "{benny} and {adam} share toys.",
+   "{maya} and {lina} share food.",
+   "{benny} and friends play together.",
+   "{benny} smiles with happy friends."
+  ],
+  "ai": true
  }
 ]
