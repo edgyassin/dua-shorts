@@ -4854,5 +4854,29 @@
    "{benny} smiles with happy friends."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_shares_cookies_202",
+  "title": "Benny Shares Cookies 🍪",
+  "theme": "moral",
+  "moral": "Sharing makes everyone happy",
+  "lines": [
+   "Yay, {benny} baked cookies!",
+   "{benny} has big smile",
+   "Friends come to play",
+   "{adam} and {maya} want cookies",
+   "{benny} shares with friends",
+   "Everyone gets a cookie",
+   "Friends are very happy",
+   "Sharing makes everyone happy"
+  ],
+  "scenes": [
+   "{benny} in kitchen with cookies",
+   "{benny} with {adam} and {maya}",
+   "{benny} sharing cookies with friends",
+   "{adam} and {maya} eating cookies",
+   "{benny} smiling with happy friends"
+  ],
+  "ai": true
  }
 ]
