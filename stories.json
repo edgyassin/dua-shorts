@@ -4806,5 +4806,29 @@
    "{benny} giving to {lina}."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_helping_at_home_200",
+  "title": "Helping at Home 🏠",
+  "theme": "moral",
+  "moral": "Helping parents makes them happy.",
+  "lines": [
+   "Mom is tired.",
+   "She needs help.",
+   "Kids can assist.",
+   "It's fun to help.",
+   "We can learn.",
+   "Helping is caring.",
+   "Everyone smiles.",
+   "Helping parents makes them happy."
+  ],
+  "scenes": [
+   "{benny} and {adam} watching mom",
+   "{maya} and {lina} helping mom",
+   "{benny} doing laundry",
+   "{adam} and {maya} cooking",
+   "{lina} and {benny} cleaning"
+  ],
+  "ai": true
  }
 ]
