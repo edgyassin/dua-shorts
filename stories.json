@@ -4902,5 +4902,29 @@
    "{benny}, {adam}, {maya}, and {lina} playing together"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_help_each_day_204",
+  "title": "Friends Help Each Day 🐰",
+  "theme": "moral",
+  "moral": "Helping friends makes everyone happy.",
+  "lines": [
+   "Something fun happened today!",
+   "Friends played outside together.",
+   "They laughed and had fun.",
+   "Then they helped each other.",
+   "Everyone felt happy inside.",
+   "Friends make life more fun.",
+   "We should help our friends.",
+   "Helping friends makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} and {adam} playing.",
+   "{maya} and {lina} joining.",
+   "{benny} helping {maya}.",
+   "{adam} and {lina} smiling.",
+   "{benny} and friends hugging."
+  ],
+  "ai": true
  }
 ]
