@@ -4878,5 +4878,29 @@
    "{benny} smiling with happy friends"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_play_together_203",
+  "title": "Friends Play Together 🐰",
+  "theme": "moral",
+  "moral": "Friendship makes everyone happy.",
+  "lines": [
+   "Oh no, {benny} is lonely!",
+   "He finds {adam} outside.",
+   "They play soccer together.",
+   "Then {maya} joins them.",
+   "They laugh and have fun.",
+   "{lina} comes with toys.",
+   "They share and play more.",
+   "Friendship makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} sitting alone",
+   "{benny} and {adam} playing soccer",
+   "{maya} joining {benny} and {adam}",
+   "{lina} sharing toys with friends",
+   "{benny}, {adam}, {maya}, and {lina} playing together"
+  ],
+  "ai": true
  }
 ]
