@@ -4926,5 +4926,29 @@
    "{benny} and friends hugging."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_shares_toys_205",
+  "title": "Benny Shares Toys 🎀",
+  "theme": "moral",
+  "moral": "Sharing makes everyone happy.",
+  "lines": [
+   "Oh no, toys are everywhere!",
+   "Toys belong to {benny}.",
+   "But {adam} wants to play.",
+   "They can play together.",
+   "Now {maya} joins the fun.",
+   "Everyone is smiling now.",
+   "Toys are for sharing always.",
+   "Sharing makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} plays with blocks.",
+   "{benny} and {adam} share toys.",
+   "{maya} builds a castle with {benny}.",
+   "{lina} and {maya} play together.",
+   "{benny} and friends laugh happily."
+  ],
+  "ai": true
  }
 ]
