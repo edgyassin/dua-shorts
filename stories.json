@@ -4950,5 +4950,29 @@
    "{benny} and friends laugh happily."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_thankful_heart_206",
+  "title": "Benny's Thankful Heart 🙏",
+  "theme": "moral",
+  "moral": "Gratitude makes us happy and strong.",
+  "lines": [
+   "Sunshine fills the sky.",
+   "Birds sing sweet songs.",
+   "Kids play outside.",
+   "Smiles are everywhere.",
+   "Hearts are full of joy.",
+   "Life is a gift.",
+   "Be thankful always.",
+   "Gratitude makes us happy and strong."
+  ],
+  "scenes": [
+   "{benny} runs in a field.",
+   "{adam} and {maya} play with {benny}.",
+   "{lina} shares a big smile with {benny}.",
+   "{benny} hugs a happy tree.",
+   "{benny} and friends dance together."
+  ],
+  "ai": true
  }
 ]
