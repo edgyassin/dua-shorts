@@ -4974,5 +4974,29 @@
    "{benny} and friends dance together."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_says_sorry_again_207",
+  "title": "Benny Says Sorry Again 🐰",
+  "theme": "moral",
+  "moral": "Saying sorry makes everything okay.",
+  "lines": [
+   "Something broke!",
+   "It was {benny}'s fault.",
+   "He felt bad.",
+   "He said sorry.",
+   "His friend smiled.",
+   "They hugged.",
+   "Friends forgave.",
+   "Saying sorry makes everything okay."
+  ],
+  "scenes": [
+   "{benny} playing with blocks",
+   "{benny} looking sad",
+   "{benny} talking to {adam}",
+   "{adam} smiling at {benny}",
+   "{benny} hugging {adam}"
+  ],
+  "ai": true
  }
 ]
