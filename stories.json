@@ -4998,5 +4998,29 @@
    "{benny} hugging {adam}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_surprise_208",
+  "title": "Benny's Kind Surprise 🌟",
+  "theme": "moral",
+  "moral": "Kindness makes everyone happy.",
+  "lines": [
+   "Something special happened today!",
+   "It was a sunny day.",
+   "Everyone was smiling.",
+   "They felt happy inside.",
+   "Kindness is very powerful.",
+   "It helps everyone feel better.",
+   "We should be kind always.",
+   "Kindness makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} jumping with joy",
+   "{adam} and {maya} playing together",
+   "{lina} sharing toys with {benny}",
+   "{benny} hugging {lina}",
+   "{adam} and {maya} smiling at {benny}"
+  ],
+  "ai": true
  }
 ]
