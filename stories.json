@@ -5022,5 +5022,29 @@
    "{adam} and {maya} smiling at {benny}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_finds_courage_209",
+  "title": "Benny Finds Courage 🦸",
+  "theme": "moral",
+  "moral": "Courage helps us face our fears.",
+  "lines": [
+   "Something scary is coming!",
+   "{benny} is very afraid.",
+   "He sees a big dog.",
+   "{benny} wants to run away.",
+   "But then he remembers something.",
+   "He takes a deep breath.",
+   "{benny} faces the dog calmly.",
+   "Courage helps us face our fears."
+  ],
+  "scenes": [
+   "{benny} sees a big storm cloud.",
+   "{benny} stands in front of a big dog.",
+   "{benny} takes a deep breath alone.",
+   "{benny} faces the dog with {adam}.",
+   "{benny} smiles after facing the dog."
+  ],
+  "ai": true
  }
 ]
