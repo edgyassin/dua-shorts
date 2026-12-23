@@ -5070,5 +5070,29 @@
    "{benny}, {adam}, {maya}, {lina} celebrating."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_gift_211",
+  "title": "Benny's Kind Gift 🎁",
+  "theme": "moral",
+  "moral": "Kindness makes everyone happy.",
+  "lines": [
+   "Something special happened today!",
+   "{benny} was excited.",
+   "He saw {lina} crying.",
+   "He wanted to help her.",
+   "He gave her a toy.",
+   "{lina} smiled at {benny}.",
+   "{benny} felt happy too.",
+   "Kindness makes everyone happy."
+  ],
+  "scenes": [
+   "{benny} running with a big smile.",
+   "{benny} seeing {lina} crying alone.",
+   "{benny} giving {lina} a stuffed animal.",
+   "{lina} hugging {benny} and smiling.",
+   "{benny} and {lina} playing together."
+  ],
+  "ai": true
  }
 ]
