@@ -5118,5 +5118,29 @@
    "{'image': '{benny} and friends smiling together'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_wait_213",
+  "title": "Benny's Big Wait 🐰",
+  "theme": "moral",
+  "moral": "Patience helps us get what we want.",
+  "lines": [
+   "Something exciting is coming!",
+   "It's a sunny day.",
+   "The wait is long.",
+   "Be calm and patient.",
+   "Good things come slowly.",
+   "Waiting is not easy.",
+   "But it's always worth it.",
+   "Patience helps us get what we want."
+  ],
+  "scenes": [
+   "{benny} looking up at sky.",
+   "{benny} and {adam} sitting on bench.",
+   "{maya} and {lina} playing nearby.",
+   "{benny} watching a growing plant.",
+   "{benny} smiling with a big reward."
+  ],
+  "ai": true
  }
 ]
