@@ -5094,5 +5094,29 @@
    "{benny} and {lina} playing together."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_help_each_other_212",
+  "title": "Friends Help Each Other 🐰",
+  "theme": "moral",
+  "moral": "Helping others is a kind thing to do.",
+  "lines": [
+   "Something special happened today!",
+   "It was sunny outside.",
+   "Everyone was happy.",
+   "Friends were playing together.",
+   "They were laughing loudly.",
+   "Then {benny} fell down.",
+   "His friends helped him up.",
+   "Helping others is a kind thing to do."
+  ],
+  "scenes": [
+   "{'image': '{benny} and {adam} running outside'}",
+   "{'image': '{maya} and {lina} playing together'}",
+   "{'image': '{benny} falling down'}",
+   "{'image': '{adam} helping {benny} up'}",
+   "{'image': '{benny} and friends smiling together'}"
+  ],
+  "ai": true
  }
 ]
