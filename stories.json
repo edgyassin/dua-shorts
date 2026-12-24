@@ -5142,5 +5142,29 @@
    "{benny} smiling with a big reward."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_helping_at_home_214",
+  "title": "Helping at Home 🏠",
+  "theme": "moral",
+  "moral": "Helping parents makes them happy",
+  "lines": [
+   "Something exciting happens today!",
+   "It is sunny outside.",
+   "The kids want to play.",
+   "But mom needs help.",
+   "So {benny} lends a hand.",
+   "And {adam} assists too.",
+   "Together they finish chores.",
+   "Helping parents makes them happy"
+  ],
+  "scenes": [
+   "{benny} and {adam} playing",
+   "{benny} and mom in kitchen",
+   "{adam} holding a broom",
+   "{benny} and {adam} smiling",
+   "{benny} hugging mom"
+  ],
+  "ai": true
  }
 ]
