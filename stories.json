@@ -5166,5 +5166,29 @@
    "{benny} hugging mom"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_says_sorry_215",
+  "title": "Benny Says Sorry 🐰",
+  "theme": "moral",
+  "moral": "Saying sorry makes everything okay.",
+  "lines": [
+   "Oh no, accident happened!",
+   "Toys are all over floor.",
+   "Someone is very upset.",
+   "It was {benny}'s mistake.",
+   "He must say sorry now.",
+   "His friend {maya} is crying.",
+   "{benny} hugs {maya} tightly.",
+   "Saying sorry makes everything okay."
+  ],
+  "scenes": [
+   "{benny} and {maya} playing",
+   "{benny} and broken toys",
+   "{maya} crying and {benny} looking sad",
+   "{benny} hugging {maya}",
+   "{benny} and {maya} smiling together"
+  ],
+  "ai": true
  }
 ]
