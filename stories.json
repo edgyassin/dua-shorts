@@ -5190,5 +5190,29 @@
    "{benny} and {maya} smiling together"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_play_together_216",
+  "title": "Friends Play Together 🐰",
+  "theme": "moral",
+  "moral": "Friendship makes everyone happy.",
+  "lines": [
+   "Something fun happens today!",
+   "Kids are playing outside.",
+   "They laugh and run.",
+   "Friends make everyone happy.",
+   "They share and care.",
+   "Everyone feels special.",
+   "They play as a team.",
+   "Friendship makes everyone happy."
+  ],
+  "scenes": [
+   "{'image': '{benny} and {adam} playing soccer'}",
+   "{'image': '{maya} and {lina} on swings'}",
+   "{'image': '{benny} and {adam} sharing toys'}",
+   "{'image': '{maya} and {lina} having picnic'}",
+   "{'image': '{benny}, {adam}, {maya}, and {lina} hugging'}"
+  ],
+  "ai": true
  }
 ]
