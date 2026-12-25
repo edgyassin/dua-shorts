@@ -5214,5 +5214,29 @@
    "{'image': '{benny}, {adam}, {maya}, and {lina} hugging'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_try_217",
+  "title": "Benny's Big Try 🏋️",
+  "theme": "moral",
+  "moral": "Not giving up leads to success.",
+  "lines": [
+   "Something big happened today!",
+   "It was sunny outside.",
+   "Everyone was excited.",
+   "They all wanted to climb.",
+   "But it was very hard.",
+   "Many gave up quickly.",
+   "But {benny} kept trying.",
+   "Not giving up leads to success."
+  ],
+  "scenes": [
+   "{benny} standing in front of a big mountain.",
+   "{adam} and {maya} watching {benny}.",
+   "{benny} climbing with a determined face.",
+   "{lina} cheering {benny} on from below.",
+   "{benny} reaching the top with a big smile."
+  ],
+  "ai": true
  }
 ]
