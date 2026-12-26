@@ -5262,5 +5262,29 @@
    "{benny} smiles with {maya}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_day_219",
+  "title": "Benny's Kind Day 🌞",
+  "theme": "moral|islamic",
+  "moral": "Being kind and saying thank you is important.",
+  "lines": [
+   "Something wonderful happened today!",
+   "It started with {benny}.",
+   "He said Bismillah.",
+   "Then {adam} shared.",
+   "They gave to {lina}.",
+   "She said Alhamdulillah.",
+   "Everyone felt happy.",
+   "Being kind and saying thank you is important."
+  ],
+  "scenes": [
+   "{benny} waking up.",
+   "{benny} and {adam} eating.",
+   "{benny} giving to {lina}.",
+   "{lina} smiling at {benny}.",
+   "{benny} and friends playing."
+  ],
+  "ai": true
  }
 ]
