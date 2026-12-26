@@ -5238,5 +5238,29 @@
    "{benny} reaching the top with a big smile."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_finds_courage_218",
+  "title": "Benny Finds Courage 🦸",
+  "theme": "moral",
+  "moral": "Courage helps us face our fears.",
+  "lines": [
+   "Something scary is coming!",
+   "Dark clouds are gathering.",
+   "Thunder is very loud.",
+   "{benny} is hiding now.",
+   "{benny} finds inner strength.",
+   "{benny} stands up tall.",
+   "{benny} faces the storm.",
+   "Courage helps us face our fears."
+  ],
+  "scenes": [
+   "{benny} sees dark clouds",
+   "{benny} hears thunder loud",
+   "{benny} stands with {adam}",
+   "{benny} faces storm alone",
+   "{benny} smiles with {maya}"
+  ],
+  "ai": true
  }
 ]
