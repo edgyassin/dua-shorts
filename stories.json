@@ -5360,5 +5360,29 @@
    "{benny} smiles with friends"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_surprise_223",
+  "title": "Benny's Kind Surprise 🎁",
+  "theme": "moral",
+  "moral": "Kindness makes everyone happy",
+  "lines": [
+   "Something special happened today!",
+   "{benny} felt happy inside",
+   "He saw {lina} feeling sad",
+   "He decided to help her",
+   "He gave her a big hug",
+   "She smiled and felt better",
+   "{benny} and {lina} played together",
+   "Kindness makes everyone happy"
+  ],
+  "scenes": [
+   "{benny} running with a surprise gift",
+   "{lina} sitting alone on a bench",
+   "{benny} giving {lina} a big hug",
+   "{benny} and {lina} playing together",
+   "{benny} and {lina} smiling at each other"
+  ],
+  "ai": true
  }
 ]
