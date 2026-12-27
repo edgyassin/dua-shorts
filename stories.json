@@ -5310,5 +5310,31 @@
    "{benny}, {adam}, {maya}, and {lina} playing together"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_sorry_makes_things_right_221",
+  "title": "Sorry Makes Things Right 🙏",
+  "theme": "moral",
+  "moral": "Saying sorry fixes hurt feelings.",
+  "lines": [
+   "Oh no, {benny} broke it!",
+   "He felt bad inside.",
+   "Took a deep breath.",
+   "Ran to {adam}.",
+   "Said sorry loudly.",
+   "Hugged {adam} tight.",
+   "Friends smiled again.",
+   "Saying sorry fixes.",
+   "Saying sorry heals.",
+   "Saying sorry helps."
+  ],
+  "scenes": [
+   "{'image': '{benny} holding broken toy'}",
+   "{'image': '{benny} looking sad'}",
+   "{'image': '{benny} running to {adam}'}",
+   "{'image': '{benny} hugging {adam}'}",
+   "{'image': '{benny} and {adam} smiling'}"
+  ],
+  "ai": true
  }
 ]
