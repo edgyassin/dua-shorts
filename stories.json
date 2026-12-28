@@ -5408,5 +5408,29 @@
    "{'image': '{benny} and friends share smiles.'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_finds_brave_heart_225",
+  "title": "Benny Finds Brave Heart 🦸",
+  "theme": "moral",
+  "moral": "Courage helps us face our fears.",
+  "lines": [
+   "Something scary happens!",
+   "Darkness falls at night.",
+   "Shadows make {benny} nervous.",
+   "He takes a deep breath.",
+   "Fear starts to fade away.",
+   "Courage grows in his heart.",
+   "He feels brave and strong.",
+   "Courage helps us face our fears."
+  ],
+  "scenes": [
+   "{'image': '{benny} in a dark forest'}",
+   "{'image': '{benny} and {adam} holding flashlights'}",
+   "{'image': '{benny} standing tall with a brave smile'}",
+   "{'image': '{maya} and {lina} cheering for {benny}'}",
+   "{'image': '{benny} with a heart full of courage'}"
+  ],
+  "ai": true
  }
 ]
