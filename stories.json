@@ -5384,5 +5384,29 @@
    "{benny} and {lina} smiling at each other"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_grateful_friends_224",
+  "title": "Grateful Friends 🙏",
+  "theme": "moral",
+  "moral": "Gratitude makes everyone happy.",
+  "lines": [
+   "Sunshine fills the sky.",
+   "Birds sing sweet songs.",
+   "Everyone feels happy.",
+   "Smiles are all around.",
+   "Hearts are full joy.",
+   "Thanks are given freely.",
+   "Love is shared openly.",
+   "Gratitude makes everyone happy."
+  ],
+  "scenes": [
+   "{'image': '{benny} and {adam} play outside.'}",
+   "{'image': '{maya} and {lina} laugh together.'}",
+   "{'image': '{benny} thanks {adam} for help.'}",
+   "{'image': '{maya} hugs {lina} with love.'}",
+   "{'image': '{benny} and friends share smiles.'}"
+  ],
+  "ai": true
  }
 ]
