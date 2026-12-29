@@ -5480,5 +5480,29 @@
    "{benny}, {adam}, {maya}, and {lina} celebrating"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_ways_228",
+  "title": "Benny's Kind Ways 🐰",
+  "theme": "moral|islamic",
+  "moral": "Saying Bismillah and being kind is important.",
+  "lines": [
+   "Magic happens today!",
+   "Benny eats with Bismillah.",
+   "He says Alhamdulillah too.",
+   "Benny gives to charity.",
+   "He feels happy inside.",
+   "Benny is very kind.",
+   "He loves helping others.",
+   "Kindness matters always."
+  ],
+  "scenes": [
+   "{'image': '{benny} eating with friends'}",
+   "{'image': '{benny} saying Bismillah'}",
+   "{'image': '{adam} and {maya} giving charity'}",
+   "{'image': '{lina} and {benny} helping others'}",
+   "{'image': '{benny} smiling with friends'}"
+  ],
+  "ai": true
  }
 ]
