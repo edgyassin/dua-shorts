@@ -5432,5 +5432,29 @@
    "{'image': '{benny} with a heart full of courage'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_truthful_tale_226",
+  "title": "Benny's Truthful Tale 🐰",
+  "theme": "moral",
+  "moral": "Honesty is always the best choice.",
+  "lines": [
+   "Something shiny fell from {benny}'s pocket.",
+   "He found a coin on the ground.",
+   "{benny} thought about keeping it.",
+   "But then he remembered a rule.",
+   "{benny} decided to ask {adam}.",
+   "{adam} said to find the owner.",
+   "{benny} and {adam} searched together.",
+   "Honesty is always the best choice."
+  ],
+  "scenes": [
+   "{benny} holding a shiny coin.",
+   "{benny} and {adam} talking quietly.",
+   "{benny} and {adam} searching outside.",
+   "{benny} returning the coin to {lina}.",
+   "{benny} and {adam} smiling together."
+  ],
+  "ai": true
  }
 ]
