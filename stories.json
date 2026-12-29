@@ -5504,5 +5504,29 @@
    "{'image': '{benny} smiling with friends'}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_shares_toys_229",
+  "title": "Benny Shares Toys 🎀",
+  "theme": "moral",
+  "moral": "Sharing makes everyone happy",
+  "lines": [
+   "Something special happened today!",
+   "The sun was shining brightly outside.",
+   "Children were playing together happily.",
+   "They were taking turns with toys.",
+   "Everyone was smiling and laughing.",
+   "Friendship and sharing filled the air.",
+   "Kindness was all around them.",
+   "Sharing makes everyone happy"
+  ],
+  "scenes": [
+   "{benny} playing with blocks",
+   "{adam} and {maya} running together",
+   "{benny} sharing toys with {lina}",
+   "{lina} smiling at {benny}",
+   "{benny} and friends playing together"
+  ],
+  "ai": true
  }
 ]
