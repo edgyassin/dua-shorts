@@ -5528,5 +5528,29 @@
    "{benny} and friends playing together"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_helping_hands_230",
+  "title": "Helping Hands 🐰",
+  "theme": "moral",
+  "moral": "Helping parents makes them happy",
+  "lines": [
+   "Sunrise at {benny}'s house!",
+   "Mom needs help today.",
+   "Dad is very busy.",
+   "Everyone must assist.",
+   "Cleaning is fun work.",
+   "Toys away in boxes.",
+   "Kitchen is spotless now.",
+   "Helping parents makes them happy"
+  ],
+  "scenes": [
+   "{benny} wakes up early",
+   "{benny} and {adam} clean",
+   "{maya} and {lina} play",
+   "{benny} and {adam} cook",
+   "{benny} and family smile"
+  ],
+  "ai": true
  }
 ]
