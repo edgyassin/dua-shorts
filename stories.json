@@ -5552,5 +5552,31 @@
    "{benny} and family smile"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_waits_for_spring_231",
+  "title": "Benny Waits for Spring 🌷",
+  "theme": "moral",
+  "moral": "Patience helps us wait for good things.",
+  "lines": [
+   "Something amazing is coming!",
+   "It will take some time.",
+   "Be patient every day.",
+   "Good things come slowly.",
+   "Wait and see what happens.",
+   "Smile and be happy now.",
+   "Waiting is not always easy.",
+   "But it's always worth it.",
+   "Patience helps us wait.",
+   "For good things to come."
+  ],
+  "scenes": [
+   "{benny} looks at calendar.",
+   "{benny} and {lina} plant seeds.",
+   "{benny} waters growing plants.",
+   "{benny} and {lina} wait together.",
+   "{benny} sees beautiful flowers."
+  ],
+  "ai": true
  }
 ]
