@@ -5626,5 +5626,29 @@
    "{benny} hugging {lina}."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_finds_courage_234",
+  "title": "Benny Finds Courage 🦸",
+  "theme": "moral",
+  "moral": "Courage helps us face challenges.",
+  "lines": [
+   "Something big is coming!",
+   "It's very loud.",
+   "Everyone is scared.",
+   "But {benny} is brave.",
+   "He faces the noise.",
+   "It's just a parade.",
+   "Everyone cheers now.",
+   "Courage helps us face challenges."
+  ],
+  "scenes": [
+   "{benny} looks up.",
+   "{adam} and {maya} hide.",
+   "{benny} steps forward.",
+   "{lina} joins {benny}.",
+   "{benny} smiles proudly."
+  ],
+  "ai": true
  }
 ]
