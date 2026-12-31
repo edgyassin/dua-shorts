@@ -5578,5 +5578,29 @@
    "{benny} sees beautiful flowers."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_kind_heart_232",
+  "title": "Benny's Kind Heart ❤️",
+  "theme": "moral|islamic",
+  "moral": "Being kind and giving charity is important.",
+  "lines": [
+   "Sunrise over {benny}'s house.",
+   "He says Bismillah.",
+   "Eats food with {adam}.",
+   "Says Alhamdulillah.",
+   "Meets {maya} and {lina}.",
+   "Gives them charity.",
+   "They smile together.",
+   "Kindness is a virtue."
+  ],
+  "scenes": [
+   "{benny} in morning light.",
+   "{benny} and {adam} eating.",
+   "{maya} and {lina} playing.",
+   "{benny} giving charity.",
+   "{benny} with friends smiling."
+  ],
+  "ai": true
  }
 ]
