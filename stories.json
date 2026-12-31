@@ -5602,5 +5602,29 @@
    "{benny} with friends smiling."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_grateful_day_233",
+  "title": "Benny's Grateful Day 🙏",
+  "theme": "moral",
+  "moral": "Being grateful makes us happy.",
+  "lines": [
+   "Sunshine woke {benny} up.",
+   "He jumped out of bed.",
+   "He felt happy today.",
+   "He thought of his friends.",
+   "They made him feel lucky.",
+   "He wanted to thank them.",
+   "He made a grateful list.",
+   "Being grateful makes us happy."
+  ],
+  "scenes": [
+   "{benny} waking up in bed.",
+   "{benny} jumping with joy.",
+   "{benny} and {maya} playing.",
+   "{benny} writing a list.",
+   "{benny} hugging {lina}."
+  ],
+  "ai": true
  }
 ]
