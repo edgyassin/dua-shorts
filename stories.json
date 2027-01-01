@@ -5650,5 +5650,29 @@
    "{benny} smiles proudly."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_brave_leap_235",
+  "title": "Benny's Brave Leap 🦸",
+  "theme": "moral",
+  "moral": "Courage helps us face our fears.",
+  "lines": [
+   "Something big happened today!",
+   "It was sunny outside.",
+   "The park was open.",
+   "Children were playing.",
+   "Everyone was laughing.",
+   "Then {benny} saw it.",
+   "He felt a bit scared.",
+   "Courage helps us face our fears."
+  ],
+  "scenes": [
+   "{benny} standing at park entrance",
+   "{adam} and {maya} playing swings",
+   "{lina} going up a ladder",
+   "{benny} looking up at a big slide",
+   "{benny} sliding down with friends"
+  ],
+  "ai": true
  }
 ]
