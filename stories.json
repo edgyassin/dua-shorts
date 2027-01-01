@@ -5674,5 +5674,29 @@
    "{benny} sliding down with friends"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_s_big_climb_236",
+  "title": "Benny's Big Climb 🏔️",
+  "theme": "moral",
+  "moral": "Never give up on your goals.",
+  "lines": [
+   "Oh no, a big hill!",
+   "Run {benny}.",
+   "Keep going {benny}.",
+   "You can do it.",
+   "Try again {benny}.",
+   "Keep climbing {benny}.",
+   "Almost there {benny}.",
+   "Never give up."
+  ],
+  "scenes": [
+   "{benny} at hill.",
+   "{benny} running.",
+   "{benny} and {adam}.",
+   "{benny} climbing.",
+   "{benny} smiling."
+  ],
+  "ai": true
  }
 ]
