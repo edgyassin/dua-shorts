@@ -5698,5 +5698,29 @@
    "{benny} smiling."
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_says_sorry_237",
+  "title": "Benny Says Sorry 🙏",
+  "theme": "moral",
+  "moral": "Saying sorry fixes mistakes.",
+  "lines": [
+   "Something broke!",
+   "It was {benny}'s fault.",
+   "He felt bad.",
+   "He said sorry.",
+   "His friend forgave.",
+   "They hugged.",
+   "Now they're friends.",
+   "Saying sorry fixes mistakes."
+  ],
+  "scenes": [
+   "{benny} playing",
+   "{benny} breaking toy",
+   "{benny} looking sad",
+   "{benny} hugging {adam}",
+   "{benny} smiling"
+  ],
+  "ai": true
  }
 ]
