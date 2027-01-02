@@ -5770,5 +5770,29 @@
    "{lina} hugging {benny}"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_benny_faces_fear_240",
+  "title": "Benny Faces Fear 🦸",
+  "theme": "moral",
+  "moral": "Courage helps us face our fears.",
+  "lines": [
+   "Suddenly, {benny} saw a big dog.",
+   "He felt scared and wanted to run.",
+   "But {benny} took a deep breath.",
+   "And stood up very tall now.",
+   "He remembered {adam} was near.",
+   "And {adam} was smiling at him.",
+   "So {benny} felt brave again.",
+   "Courage helps us face our fears."
+  ],
+  "scenes": [
+   "{benny} sees a big dog.",
+   "{benny} stands tall with {adam}.",
+   "{maya} and {lina} watch from afar.",
+   "{benny} smiles with new courage.",
+   "{benny} and {adam} walk together."
+  ],
+  "ai": true
  }
 ]
