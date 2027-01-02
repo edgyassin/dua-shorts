@@ -5746,5 +5746,29 @@
    "{benny} standing at the top of the hill"
   ],
   "ai": true
+ },
+ {
+  "id": "ai_friends_play_together_239",
+  "title": "Friends Play Together 🐰",
+  "theme": "moral",
+  "moral": "Friendship makes us happy and strong.",
+  "lines": [
+   "Something fun is happening!",
+   "Kids are playing outside.",
+   "They are laughing together.",
+   "Everyone is having fun.",
+   "They are helping each other.",
+   "They share their toys.",
+   "They feel happy together.",
+   "Friendship makes us happy and strong."
+  ],
+  "scenes": [
+   "{benny} and {adam} running",
+   "{maya} and {lina} smiling",
+   "{benny} sharing toys",
+   "{adam} helping {maya}",
+   "{lina} hugging {benny}"
+  ],
+  "ai": true
  }
 ]
